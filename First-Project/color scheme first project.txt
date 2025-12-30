@@ -1,0 +1,26 @@
+navbar color:
+bg - #333333 , text - #FFFFFF
+
+Main Content: 
+bg - #FFFFFF , text- #333333
+
+Hero Section: 
+bg - #F72C5B , text - #FFFFFF 
+
+Menus: 
+bg - #FF7043 , text - #FFFFFF
+
+Testimonials:
+bg - #F8BBD0 , text - #FFFFFF
+
+Contact Section:
+bg - #0288D1 , text - #FFFFFF
+
+
+#C94B2A (a warm, slightly orange-toned red)
+#F44336 (a bold, spicy red)
+ #5D4037 (a rich brown with red undertones)
+#FDD835 (a soft, golden yellow, reminiscent of a ramen egg yolk)
+		#D9C59B (a soft, warm beige for the noodles)
+	#66BB6A (a fresh, vibrant green, like the spring onions)
+#8D6E63 (a muted ginger color for a subtle, earthy touch)

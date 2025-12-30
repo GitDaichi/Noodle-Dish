@@ -1,0 +1,127 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    color:white;
+    
+}
+body{
+    width:100vw;
+    height:100vh; 
+      
+}
+header{
+    background-color: #333333;
+ }
+nav{
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding:15px;
+    height:100px;
+}
+.logo img{ 
+    width:30%;
+    /* mix-blend-mode:color-burn; */
+    background: transparent;
+}
+
+.list-items{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: end;
+    gap:50px;
+   
+}
+.list-items li{
+    
+    text-transform: uppercase;
+    list-style-type: none;
+}
+.list-items li a{
+    text-decoration: none;
+    color:white;
+    letter-spacing: 3px;
+    font-size: 16px;
+}
+
+.main-hero{
+    display:flex;
+    padding:70px;
+    height:calc(100vh - 100px);
+    justify-content: center;
+    align-items: center;
+    background-color: #C94B2A;
+}
+.hero-left{
+    
+    line-height: 50px;
+    padding:10px;
+    max-width: 600px;
+}
+.hero-left-title{
+    line-height: 70px;
+}
+.hero-left-title h1{
+    font-size:48px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color:white;
+    font-family: "Poppins", sans-serif;
+}
+.hero-left .hero-left-description{
+    font-size: 20px;
+    line-height: 40px;
+    letter-spacing: 1px;
+    padding: 20px 0px;
+}
+.main-hero .hero-left .hero-left-button{
+    display:flex;
+    flex-direction: row;
+    
+    width:fit-content;
+ }
+
+ .main-hero .hero-left .hero-left-button h3{
+     border-top-right-radius:10px;
+     border-bottom-right-radius:10px;
+     background-color: red;
+     width:fit-content;
+     padding: 5px 20px;
+ }
+ .main-hero .hero-left .hero-left-button p{
+     border-top-left-radius:10px;
+     border-bottom-left-radius:10px;
+     background-color: #FDD835;
+     width:fit-content;
+     padding: 5px 25px;
+     font-size:24px;
+     font-weight: bold;
+ }
+ .main-hero .hero-left .hero-left-button{
+    display:flex;
+    flex-direction: row;
+    
+    width:fit-content;
+ }
+
+ .main-hero .hero-left .hero-left-button h3{
+     border-top-right-radius:10px;
+     border-bottom-right-radius:10px;
+     background-color: red;
+     width:fit-content;
+     padding: 5px 20px;
+ }
+ .main-hero .hero-left .hero-left-button p{
+     border-top-left-radius:10px;
+     border-bottom-left-radius:10px;
+     background-color: #FDD835;
+     width:fit-content;
+     padding: 5px 25px;
+     font-size:24px;
+     font-weight: bold;
+ }
+ p{
+    color:black;
+ }
